@@ -1,6 +1,4 @@
-## Hi there 👋
-
-## Hi, I'm Jishnu
+## Hi there 👋, I'm Jishnu
 
 PhD student at the  University of Manchester, working on
 problems of deformable bodies in fluid-flow at low Re.
